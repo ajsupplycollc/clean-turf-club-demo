@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Turf Club | Professional Turf Cleaning & Sanitizing</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--blue:#0277bd;--blue-light:#039be5;--teal:#00897b;--dark:#0d1117;--bg:#f4f8fb}
+  body{font-family:'Barlow',sans-serif;background:var(--bg);color:#1a1a1a}
+  nav{background:#fff;border-bottom:3px solid var(--blue);padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+  .brand{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:#111}
+  .brand span{color:var(--blue)}
+  nav a.cta{background:var(--blue);color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+  nav a.cta:hover{background:var(--blue-light)}
+  .hero{background:linear-gradient(135deg,#01579b 0%,#0277bd 50%,#00897b 100%);color:#fff;padding:80px 24px 64px;text-align:center}
+  .hero h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(36px,7vw,72px);font-weight:900;text-transform:uppercase;letter-spacing:2px;line-height:1.1;margin-bottom:16px}
+  .hero h1 span{color:#b2dfdb}
+  .hero .tagline{font-size:20px;opacity:.9;margin-bottom:8px;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#b2ebf2}
+  .hero p{font-size:17px;opacity:.88;max-width:560px;margin:0 auto 36px;line-height:1.6}
+  .hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn-white{background:#fff;color:var(--blue);padding:16px 32px;border-radius:8px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:16px;letter-spacing:1.5px;text-transform:uppercase}
+  .btn-white:hover{background:#e1f5fe}
+  .btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55);padding:16px 32px;border-radius:8px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:16px;letter-spacing:1.5px;text-transform:uppercase}
+  .trust{background:#fff;border-bottom:1px solid #ddd;padding:18px 24px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#555}
+  .trust-item{display:flex;align-items:center;gap:7px}
+  section{padding:64px 24px}
+  .inner{max-width:1100px;margin:0 auto}
+  h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(28px,4vw,46px);font-weight:900;text-transform:uppercase;letter-spacing:1px;color:#111;margin-bottom:12px;text-align:center}
+  h2 span{color:var(--blue)}
+  .section-sub{text-align:center;color:#555;font-size:16px;margin-bottom:40px;line-height:1.5;max-width:600px;margin-left:auto;margin-right:auto}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+  .card{background:#fff;border:1px solid #d0e4f0;border-radius:12px;padding:28px;border-top:4px solid var(--blue)}
+  .card-icon{font-size:38px;margin-bottom:12px}
+  .card h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;color:#111}
+  .card p{font-size:15px;line-height:1.65;color:#555}
+  .dark-section{background:#01579b;color:#fff;padding:64px 24px}
+  .dark-section h2{color:#fff}
+  .dark-section h2 span{color:#b2dfdb}
+  .dark-section .section-sub{color:rgba(255,255,255,.8)}
+  .problem-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+  .problem-item{background:rgba(255,255,255,.1);border-radius:10px;padding:22px}
+  .problem-item .emoji{font-size:32px;margin-bottom:8px}
+  .problem-item h3{font-family:'Barlow Condensed',sans-serif;font-size:19px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+  .problem-item p{font-size:14px;opacity:.85;line-height:1.55}
+  .pricing{background:#e1f5fe;padding:64px 24px}
+  .pricing h2 span{color:var(--teal)}
+  .plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;max-width:900px;margin:0 auto}
+  .plan{background:#fff;border:2px solid #b3e5fc;border-radius:12px;padding:32px;text-align:center}
+  .plan.featured{border-color:var(--blue);position:relative}
+  .plan.featured::before{content:"MOST POPULAR";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--blue);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:11px;letter-spacing:2px;padding:4px 14px;border-radius:20px}
+  .plan-name{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#555;margin-bottom:8px}
+  .plan-price{font-family:'Barlow Condensed',sans-serif;font-size:48px;font-weight:900;color:#111;line-height:1}
+  .plan-unit{font-size:14px;color:#888;margin-bottom:16px}
+  .plan-features{list-style:none;text-align:left;margin-bottom:24px}
+  .plan-features li{padding:6px 0;border-bottom:1px solid #f0f0f0;font-size:14px;color:#444}
+  .plan-features li::before{content:"✓  ";color:var(--teal);font-weight:700}
+  .plan a{display:block;background:var(--blue);color:#fff;padding:12px;border-radius:8px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:15px;letter-spacing:1px;text-transform:uppercase}
+  .plan.featured a{background:var(--blue)}
+  .cta-section{background:var(--teal);color:#fff;padding:64px 24px;text-align:center}
+  .cta-section h2{color:#fff;margin-bottom:12px}
+  .cta-section p{font-size:18px;opacity:.9;max-width:500px;margin:0 auto 28px;line-height:1.5}
+  .big-phone{font-family:'Barlow Condensed',sans-serif;font-size:clamp(36px,6vw,66px);font-weight:900;letter-spacing:2px;display:block;margin-bottom:24px;text-decoration:none;color:#fff}
+  .big-phone:hover{color:#b2dfdb}
+  footer{background:#0a0a0a;color:#999;padding:28px 24px;text-align:center;font-size:14px}
+  footer a{color:#999}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand"><span>Clean Turf</span> Club</div>
+  <a class="cta" href="tel:14047973181">📞 Book a Cleaning</a>
+</nav>
+
+<div class="hero">
+  <div class="tagline">Florida's Turf Cleaning Specialists</div>
+  <h1>Your Turf<br>Deserves to Be<br><span>Actually Clean</span></h1>
+  <p>Deep cleaning, deodorizing, and sanitizing for artificial grass — pet areas, backyards, putting greens, and commercial turf installations across Florida.</p>
+  <div class="hero-btns">
+    <a class="btn-white" href="tel:14047973181">Book a Cleaning</a>
+    <a class="btn-outline" href="#services">Our Services</a>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="trust-item">🧼 Deep Clean & Sanitize</div>
+  <div class="trust-item">🐾 Pet Odor Specialists</div>
+  <div class="trust-item">🌿 Eco-Friendly Products</div>
+  <div class="trust-item">📍 Serving All of Florida</div>
+  <div class="trust-item">✅ Licensed & Insured</div>
+</div>
+
+<section id="services">
+  <div class="inner">
+    <h2>What We <span>Clean</span></h2>
+    <p class="section-sub">Artificial grass is low maintenance — but it's not no maintenance. Especially with pets. We handle the dirty work.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-icon">🐕</div>
+        <h3>Pet Area Deep Clean</h3>
+        <p>Remove pet waste residue, bacteria, and odors with enzymatic treatments. Safe for dogs, cats, and kids.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏡</div>
+        <h3>Residential Turf Cleaning</h3>
+        <p>Full service: rinse, deodorize, groom, and inspect. Restores that fresh-install look and smell.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏢</div>
+        <h3>Commercial Turf Service</h3>
+        <p>Recurring service plans for apartments, HOAs, offices, and sports facilities. Monthly and quarterly available.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⛳</div>
+        <h3>Putting Green Care</h3>
+        <p>Specialized cleaning for putting greens — removes debris, restores ball roll consistency, extends turf life.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧪</div>
+        <h3>Sanitizing Treatment</h3>
+        <p>Kills bacteria, mold, and mildew. Ideal after heavy rain, flooding, or high-traffic periods.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔧</div>
+        <h3>Infill Top-Up</h3>
+        <p>Restores turf fiber support and drainage as crumb rubber or sand infill breaks down over time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark-section">
+  <div class="inner">
+    <h2>Why Turf <span>Needs Cleaning</span></h2>
+    <p class="section-sub">Synthetic grass doesn't grow — but bacteria, mold, and odors absolutely do.</p>
+    <div class="problem-grid">
+      <div class="problem-item">
+        <div class="emoji">☠️</div>
+        <h3>Bacteria Buildup</h3>
+        <p>Pet waste creates a breeding ground for E. coli, Salmonella, and other pathogens — especially in Florida heat.</p>
+      </div>
+      <div class="problem-item">
+        <div class="emoji">👃</div>
+        <h3>Persistent Odors</h3>
+        <p>Water doesn't kill odor-causing bacteria. It takes enzymatic treatment to actually neutralize the source.</p>
+      </div>
+      <div class="problem-item">
+        <div class="emoji">🌧️</div>
+        <h3>Mold & Mildew</h3>
+        <p>Florida humidity + organic debris = mold. We remove it before it damages backing or infill.</p>
+      </div>
+      <div class="problem-item">
+        <div class="emoji">📉</div>
+        <h3>Premature Wear</h3>
+        <p>Dirty infill breaks down fibers faster. Regular cleaning extends the life of your investment by years.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="inner">
+    <h2>Book Your <span style="color:#b2dfdb">Cleaning Today</span></h2>
+    <p>Call Eric directly. We'll give you a quote and schedule your first service fast.</p>
+    <a class="big-phone" href="tel:14047973181">(404) 797-3181</a>
+    <a class="btn-white" href="tel:14047973181">Call Now — Get a Quote</a>
+  </div>
+</section>
+
+<footer>
+  <strong style="color:#fff">Clean Turf Club</strong> · Florida · <a href="tel:14047973181">(404) 797-3181</a> · <a href="mailto:ericsscho@gmail.com">ericsscho@gmail.com</a>
+</footer>
+
+</body>
+</html>
